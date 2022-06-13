@@ -1,4 +1,3 @@
-Welcome to the ESPLink wiki!
 windows 下使用ESPLink说明：
 1. 使用tools目录下的esp32-openocd 版本
 2. 参考命令
