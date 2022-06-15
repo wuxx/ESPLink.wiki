@@ -6,5 +6,5 @@
 ![image](https://user-images.githubusercontent.com/1648489/173272295-a6cf82e2-00b0-48b9-a6a6-4130fe895aad.png)
 
 ## Linux 下使用ESPLink说明
-参考nanoESP32-C3中的教程  
-https://github.com/wuxx/nanoESP32-C3#jtag-debug
+参考此教程  
+https://github.com/wuxx/nanoESP32-C3/blob/master/README_cn.md#jtag-debug
