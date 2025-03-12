@@ -17,7 +17,8 @@ A fatal error occurred: Failed to connect to xxx: No serial data received
 此种问题现象为无法和目标芯片建立正常通信，首先排查接线或者供电的问题，具体步骤如下  
 0 假设当前接6根线进行下载，即：GND TX RX BOOT RST 3V3  
 1 检查3.3V是否能稳定供电，可考虑换成5V给目标芯片供电，假若目标板功耗较高，则最好目标板单独供电，ESPLink不对外供电（接5根线下载）。  
-2 检查TX RX是否接反  
+2 检查杜邦线是否接触不良或者有松动的情况，可以换一组杜邦线测试看看  
+3 检查TX RX是否接反    
 串口接线说明：行业的默认规则是标记丝印是在哪块板子上，就表明是哪块板子TX或者RX。例如ESPLink上标记的U_TX，表明是ESPLink ”自己” TX，即ESPLink的串口发送，应该接目标板上的丝印为RX的串口引脚（即目标板”自己”RX），即目标板接收。  
 ESPLink-GND --- MCU-GND  
 ESPLink-TX  --- MCU-RX  
