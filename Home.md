@@ -4,8 +4,9 @@
 `.\bin\openocd.exe -f share\openocd\scripts\interface\esp_usb_bridge.cfg -f share\openocd\scripts\target\esp32s3.cfg`
 
 ## Linux 下使用ESPLink说明
-参考此教程  
-https://github.com/wuxx/nanoESP32-C3/blob/master/README_cn.md#jtag-debug
+参考命令  
+`./src/openocd -f interface/esp_usb_bridge.cfg -f target/esp32s3.cfg`
+
 7
 ## ESPLink 下载失败问题排查
 ESPLink使用esptool下载超时失败问题排查：  
